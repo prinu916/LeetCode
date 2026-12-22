@@ -160,6 +160,7 @@ LeetCode/
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/prinu916/LeetCode/tree/master/0001-two-sum) |
+| [0027-remove-element](https://github.com/prinu916/LeetCode/tree/master/0027-remove-element) |
 | [0033-search-in-rotated-sorted-array](https://github.com/prinu916/LeetCode/tree/master/0033-search-in-rotated-sorted-array) |
 | [0035-search-insert-position](https://github.com/prinu916/LeetCode/tree/master/0035-search-insert-position) |
 | [0048-rotate-image](https://github.com/prinu916/LeetCode/tree/master/0048-rotate-image) |
@@ -770,6 +771,7 @@ LeetCode/
 ## Two Pointers
 |  |
 | ------- |
+| [0027-remove-element](https://github.com/prinu916/LeetCode/tree/master/0027-remove-element) |
 | [0061-rotate-list](https://github.com/prinu916/LeetCode/tree/master/0061-rotate-list) |
 | [0151-reverse-words-in-a-string](https://github.com/prinu916/LeetCode/tree/master/0151-reverse-words-in-a-string) |
 | [0283-move-zeroes](https://github.com/prinu916/LeetCode/tree/master/0283-move-zeroes) |
